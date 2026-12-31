@@ -40,3 +40,9 @@ Android 版不申请互联网权限。通知记账可选，开启后系统会授
 [网页界面](assets/) · [Android 原生代码](java/) · [测试](tests/) · [构建说明](BUILD.md)。发行签名私钥不随源码分发，自行构建需使用自己的签名配置并相应调整 run.sh 的发行证书检查。
 
 第三方图标与 OCR 组件保留各自许可和署名，详见应用内「关于」及源码包中的 assets/icons 和 assets/ocr。品牌标识归各自权利人所有。
+
+## 许可证
+
+简记自有代码（含 v8.16.0）采用 [GNU GPL 第 3 版](LICENSE)（GPL-3.0-only）。分发修改后的程序时，请保留许可与版权声明、说明改动，并按 GPLv3 提供对应源码。仅供个人使用的修改无需公开。
+
+第三方组件、图标、商标和 OCR 数据按各自条款使用。相关说明见应用内「关于」、[银行图标许可](assets/icons/bank/LICENSE.txt)、[品牌素材来源](assets/icons/local/sources.json) 和 [OCR 许可](assets/ocr/LICENSE.txt)。
