@@ -1,0 +1,149 @@
+/* Thin specular edges on static surfaces. Only floating controls sample the live backdrop. */
+:root{
+ --edge:inset 0 1.3px 1px #fffffff2,inset 1px 0 1px #ffffffa6,inset -1px -1px 1px #ffffff80;
+ --rim:var(--edge),0 3px 7px #2838560b,0 10px 24px #2838560c;
+ --float:linear-gradient(125deg,#ffffffe3,#f5f9ffba 48%,#ffffffcf);
+ --tap:cubic-bezier(.2,.8,.23,1);
+}
+body.night{
+ --edge:inset 0 1.3px 1px #ffffff4d,inset 1px 0 1px #ffffff14,inset -1px -1px 1px #ffffff1c;
+ --rim:var(--edge),0 8px 20px #0002;
+ --float:linear-gradient(125deg,#393e4ce6,#1e2432db 60%,#343744e6)
+}
+.a11yName{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+:is(.glass,.round,.quick,.chip,.action,.seg,.inputs>*,.pad button,.days button.used,.keys .tile,dialog:not(.composer)){
+ backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+body footer :is(nav,.search),body.night footer :is(nav,.search){
+ background:radial-gradient(ellipse at 25% -35%,#fff5,transparent 67%),var(--float);
+ box-shadow:var(--edge),0 0 0 .6px #68778b29,0 5px 12px #29345210,0 14px 36px #243b5b1c;
+ -webkit-backdrop-filter:blur(14px) saturate(165%);backdrop-filter:blur(14px) saturate(165%)
+}
+nav:before,.seg:before{transition:transform .32s cubic-bezier(.25,1.13,.38,1);box-shadow:var(--edge),0 2px 6px #15264218}
+nav:before{background:linear-gradient(138deg,#bad5fa93,#98b9f244 63%,#eef7ffb3)}
+.night nav:before{background:linear-gradient(135deg,#6497ef60,#4466ac55)}
+nav button{transition:transform .17s var(--tap),color .16s ease}
+nav button.on{color:#105fc7}
+.night nav button.on{color:#a8d4ff}
+nav button svg{transition:transform .22s var(--tap)}
+nav button.on svg{transform:translateY(-1px) scale(1.06)}
+body:not(.night) main.home{
+ background:radial-gradient(ellipse 80% 280px at 90% 46px,#fbac802b,transparent),radial-gradient(ellipse 60% 300px at 4% 260px,#ff965e42,transparent),linear-gradient(166deg,#633729,#944c35 178px,#cd7656 calc(var(--paper)*2 + 72px),#f7ccaf calc(var(--paper)*2 + 235px),#f3f3f8 770px)}
+body:not(.night) .home .sheet{background:linear-gradient(163deg,#fff7ecb8,#fffaf7 240px,#f2f4fa 530px);box-shadow:var(--edge),0 -8px 30px #8c462517}
+body:not(.night) main:is([data-page="2"],[data-page="3"],[data-page="4"],[data-page="5"],.prefs){
+ background:radial-gradient(ellipse at 6% 4%,#c1e2ffb8,transparent 50%),radial-gradient(ellipse at 100% 5%,#f8ebff,transparent 53%),linear-gradient(#ecf2ff,#f3f4f8 660px)}
+body:not(.night) .calendar{background:radial-gradient(ellipse 80% 260px at 88% 2%,#dfe8ff30,transparent),linear-gradient(165deg,#27313e,#687786 247px,#ecf0f4 610px,#f5f3f2 820px)}
+main .paperCal,main .rCard,.prefGroup,.glass.box,.quick,.action{box-shadow:var(--rim)}
+body:not(.night) :is(.rCard,.prefGroup,.glass.box,.quick,.action:where(:not(.addTone,.warn,.blue,.claimAlt))){background:linear-gradient(134deg,#ffffffeb,#ffffffa8 68%,#fbfdffdd)}
+body:not(.night) .paperCal{background:linear-gradient(151deg,#f4faff83,#eff5ffad 56%,#ffffffdf)}
+body:not(.night) .paperCal button:not([aria-pressed=true]){background:linear-gradient(150deg,#ffffffb8,#ffffff57);box-shadow:inset 0 .8px 1px #fff8}
+:is(.home,.calendar,.composer) .round,.composer .seg{
+ background:radial-gradient(ellipse 70% 90% at var(--mx) var(--my),#ffffff3d,transparent),linear-gradient(140deg,#fff4,#fff1 63%,#fff3);
+ box-shadow:inset 0 1.2px 1px #ffffffb8,inset 1px 0 1px #ffffff61,inset -1px -1px 1.5px #ffffff67,0 4px 12px #3117101a;color:white
+}
+body.night .home .sheet{background:linear-gradient(#352623,#17181e 240px)}
+body.night main.home{background:linear-gradient(164deg,#43241b,#8e4a34 345px,#251e21 650px,#19191d)}
+body.night .home .receipt{color:#fff9f3;background:linear-gradient(150deg,#4d4042,#312928)}
+body.night .home .receipt :is(small,svg){color:#ebcfbb}
+body.night .composer .seg .selected{color:#181d26}
+body:not(.night) dialog:not(.composer){background:linear-gradient(149deg,#fffefef9,#ecf2fcf7 58%,#f8f8fff7);box-shadow:var(--edge),0 14px 52px #1b345c26}
+dialog:not(.composer)::backdrop{background:#14182748;backdrop-filter:blur(6px)}
+dialog.composer[open] form{height:100%;min-height:0;display:flex;flex-direction:column;overflow:hidden}
+.composer :is(.top,.pad,.inputs){flex:none;min-width:0}
+.composer .entryOptions{display:flex;flex-direction:column;flex:1 1 auto;min-height:0;min-width:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
+.composer .entryOptions>*{flex-shrink:0}
+.composer .keys:has(button):not(.moving){flex:none}
+.composer .entryOptions .dimBox{margin-bottom:5px}
+.composer .pad{background:linear-gradient(transparent,#c7d1dfb0)}
+.night .composer .pad{background:linear-gradient(transparent,#080a1266)}
+.composer .pad button{touch-action:manipulation;box-shadow:var(--edge),0 3px 7px #21355213;transition:transform .095s ease-out;font-variant-numeric:tabular-nums}
+body:not(.night) .composer .pad button:not(.done){background:linear-gradient(145deg,#fffffff2,#edf3fbd9)}
+.composer .pad .done,.night .composer .pad .done{color:white;background:linear-gradient(145deg,#448cff,#1960da);box-shadow:inset 1px 1px 1px #ffffff85,0 4px 12px #1664d936}
+@media(max-height:860px) and (min-height:676px){
+ .composer .top #symbol{display:flex;gap:6px;align-items:center;justify-content:center;margin:6px auto 0;font-size:14px}
+ .composer .top #symbol .tile{height:27px;width:27px;margin:0}
+ .composer .top output{margin-top:3px}
+}
+@media(max-height:540px) and (min-width:600px){
+ dialog.composer[open]{width:min(100%,890px)}
+ dialog.composer[open] form{display:grid;grid-template-columns:minmax(0,55fr) minmax(0,45fr);grid-template-rows:auto minmax(0,1fr) auto;grid-template-areas:"head pad" "options pad" "inputs pad"}
+ .composer .top{grid-area:head}
+ .composer .top output{font-size:23px;margin-top:2px}
+ .composer .entryOptions{grid-area:options}
+ .composer .inputs{grid-area:inputs}
+ .composer .pad{grid-area:pad;height:100%;gap:6px;margin:0;padding:10px 10px 10px 4px;grid-template-rows:repeat(4,1fr)}
+ .composer .pad button{height:100%;min-height:0}
+}
+dialog.composer[open]{overflow:hidden;margin-inline:auto}
+.composer .inputs{position:relative;box-shadow:0 -6px 10px -9px #101f492e}
+.composer .top{padding-top:max(env(safe-area-inset-top),clamp(10px,2dvh,20px))}
+.composer .top .round{top:max(env(safe-area-inset-top),clamp(10px,2dvh,20px))}
+.composer .entryOptions .sublist.paged{flex:1 0 auto;overflow:visible}
+.composer .subtrack,.composer .subpage,.composer .pager{flex-shrink:0}
+.composer .pager{justify-content:safe center;overflow-x:auto;scrollbar-width:none}
+.composer .pager button{flex:none}
+@media(max-height:680px){
+ .composer .subpage{grid-template-columns:repeat(5,minmax(0,1fr));overflow:visible}
+ .composer .sublist.paged{min-height:142px}
+}
+@media(max-width:599px) and (max-height:540px){
+ .composer .top output{font-size:22px;margin-top:1px}
+ .composer .pad button{height:clamp(34px,8.2dvh,42px);font-size:19px}
+ .composer .pad{gap:4px;padding:4px 9px 6px}
+ .composer .inputs>*{padding-block:9px}
+}
+dialog.composer.editingText[open]{top:var(--typing-top);bottom:auto;height:var(--typing-height)}
+dialog.composer.editingText[open] form{display:flex;flex-direction:column;padding-bottom:0}
+.composer.editingText .pad,.composer.editingText .top #symbol{display:none}
+.composer.editingText .top output{margin:0;font-size:22px}
+.composer.editingText .top{padding-bottom:14px}
+@media(pointer:coarse){.composer .inputs input[name=n]{font-size:16px}}
+@media(min-width:920px) and (min-height:620px){
+ body:not(.night) main.home{background:radial-gradient(ellipse 65% 60% at 26% 75%,#ffba8eaa,transparent),linear-gradient(160deg,#693627,#b46549 53%,#edab8d) fixed}
+ body:not(.night) .home .sheet{background:linear-gradient(155deg,#fff2e8,#fcfbfa 35%,#eff2fa)}
+}
+@media(prefers-reduced-transparency:reduce){
+ body footer :is(nav,.search),body.night footer :is(nav,.search){backdrop-filter:none;-webkit-backdrop-filter:none;background:#fafbfe}
+ body.night footer :is(nav,.search){background:#262b34}
+ dialog::backdrop{backdrop-filter:none!important}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*:before,*:after,dialog::backdrop{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+/* Resolve stack geometry just once. Only the travel of each card is animated. */
+main .stack{transition:none}
+main .stack .card{transition:transform .36s cubic-bezier(.2,.78,.25,1);contain:layout style}
+main .stack .card.active{contain:style}
+main .stack .card:focus-visible{outline-offset:-3px}
+@supports(content-visibility:auto){
+ main .slipStrip>.slip:nth-child(n+5){content-visibility:auto;contain-intrinsic-block-size:auto 82px}
+}
+@media(max-height:540px) and (min-width:600px){
+ .composer .pad button{min-width:0}
+}
+
+/* Repeated taps should neither queue transitions nor resample a moving backdrop. */
+footer.immediate *,footer.immediate nav:before{transition:none!important}
+body footer.immediate :is(nav,.search),body.night footer.immediate :is(nav,.search){
+ -webkit-backdrop-filter:none;backdrop-filter:none;background:linear-gradient(135deg,#fdfdff,#edf2fb)
+}
+body.night footer.immediate :is(nav,.search){background:linear-gradient(135deg,#313744,#1e2230)}
+@media(min-width:920px){
+ body:not(.night):has(main){background:linear-gradient(145deg,#dae6f3,#f5edeb 58%,#e7e8f3) fixed}
+ main .mini .film,main .walletFilm .frost{will-change:auto}
+}
+main .slipStrip>.slip{filter:none;border-radius:22px;box-shadow:0 3px 9px #23273509}
+
+/* Keep horizontal navigation separate from the vertical brand grid. */
+.composer .entryOptions .sublist:not(:empty){
+ display:grid; grid-template-columns:repeat(auto-fill,minmax(64px,1fr));
+ flex:1 1 200px; min-height:84px; align-content:start; align-items:stretch;
+ overflow:auto; gap:5px; padding:4px 10px 10px; scrollbar-width:thin;
+ background:rgba(128,148,176,.065); border-radius:18px;
+}
+.composer .entryOptions .sublist button{
+ min-width:0;min-height:68px;line-height:1.25;white-space:normal;overflow-wrap:anywhere;
+ border-radius:15px;content-visibility:auto;contain-intrinsic-height:auto 60px;
+}
+.composer .entryOptions .sublist button.picked{box-shadow:inset 0 0 0 2px currentColor}
+.composer .entryOptions .sublist:empty{display:none}
+@media(min-width:660px){.composer .entryOptions .sublist:not(:empty){grid-template-columns:repeat(auto-fill,minmax(80px,1fr))}}

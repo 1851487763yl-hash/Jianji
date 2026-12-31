@@ -1,0 +1,16 @@
+.swiftBar,#rapidRow{display:flex;align-items:center;min-width:0;gap:4px;font-size:13px;line-height:1.25}
+.swiftBar{flex:1;color:inherit}
+.swiftBar span{font-weight:650;font-variant-numeric:tabular-nums;overflow-wrap:anywhere;min-width:0}
+.swiftBar small{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#savedReceipt{position:fixed;z-index:9999;bottom:calc(100px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:min(94vw,460px);background:#203249;color:white;box-shadow:0 6px 20px #10264030;border-radius:20px;padding:3px 5px 3px 13px;box-sizing:border-box}
+#savedReceipt button,#rapidRow button{margin:0;flex:none;background:transparent;color:inherit;font:inherit;font-weight:600;border:none;padding:0 5px;min-width:48px;min-height:48px;width:auto}
+#savedReceipt button:first-of-type{color:#9fe5ff}
+#rapidRow{flex:none;padding:0 12px;height:48px}
+#rapidRow #carryPlatform{max-width:44%;background:#779ec51c;border-radius:18px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#rapidRow [hidden]{display:none}
+@media(max-height:540px) and (min-width:600px){
+dialog.composer[open]:has(#rapidRow) form{grid-template-rows:auto minmax(0,1fr) auto auto;grid-template-areas:"head pad" "options pad" "rapid pad" "inputs pad"}
+#rapidRow{grid-area:rapid}
+}
+#savedReceipt small{color:#d8e4f1}
+#rapidRow .swiftBar small{color:inherit;opacity:.78}

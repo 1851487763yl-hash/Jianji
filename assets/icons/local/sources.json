@@ -1,0 +1,441 @@
+{
+ "海底捞": {
+  "file": "b00.webp",
+  "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/23/1a/59/231a5902-ead9-4750-b48c-6d61572aac16/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg"
+ },
+ "华莱士": {
+  "file": "b01.webp",
+  "url": "https://images.deliveryhero.io/image/fd-kh/kh-logos/msv5-logo.jpg"
+ },
+ "塔斯汀": {
+  "file": "b02.webp",
+  "url": "https://p4.itc.cn/q_70/images03/20230731/08ca419d190149928610dee654649f55.jpeg"
+ },
+ "老乡鸡": {
+  "file": "b03.webp",
+  "url": "https://orion-rsrc.hyper.ai/media/2024/04/eomc0fb7.jpg"
+ },
+ "德克士": {
+  "file": "b04.webp",
+  "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3a/bc/92/3abc92ea-0726-561c-7236-931d7ce9c198/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.jpg"
+ },
+ "真功夫": {
+  "file": "b05.webp",
+  "url": "https://www.3wen.com/userfiles/images/04p.jpg"
+ },
+ "杨国福": {
+  "file": "b06.webp",
+  "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/aa/56/51/aa5651fd-aeb6-7227-414e-3a32cb3acc5e/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.jpg"
+ },
+ "张亮麻辣烫": {
+  "file": "b07.webp",
+  "url": "https://static.wixstatic.com/media/cb6ef8_6d61933edca14cc9898c1ed463a76dd5~mv2.png"
+ },
+ "永和大王": {
+  "file": "b08.webp",
+  "url": "https://b2b-jiameng.cdn.bcebos.com/online/2024/03/01/2dd616105ec42b8ad1b105194d6b166a-251971709275035-144?h=640&s=25197&w=640"
+ },
+ "呷哺呷哺": {
+  "file": "b09.webp",
+  "url": "https://static.foodtalks.cn/image/post/38a77fe30317f607fe8ba62ce5977145162c.png"
+ },
+ "西贝": {
+  "file": "b10.webp",
+  "url": "https://images.crunchbase.com/image/upload/c_pad%2Cf_auto%2Cq_auto%3Aeco%2Cdpr_1/314f648258abe6a035ba?ik-sanitizeSvg=true"
+ },
+ "萨莉亚": {
+  "file": "b11.webp",
+  "url": "https://www.saizeriya.co.jp/favicon.ico"
+ },
+ "绝味鸭脖": {
+  "file": "b12.webp",
+  "url": "https://www.google.com/s2/favicons?domain=www.juewei.cn&sz=128"
+ },
+ "周黑鸭": {
+  "file": "b13.webp",
+  "url": "https://www.google.com/s2/favicons?domain=www.zhouheiya.cn&sz=128"
+ },
+ "好利来": {
+  "file": "b14.webp",
+  "url": "https://static.foodtalks.cn/image/news/8c93e5e1a0b16529eecc7aca033d6b13ff1e.png"
+ },
+ "鲍师傅": {
+  "file": "b15.webp",
+  "url": "https://static.foodtalks.cn/company/images/414/407logo.png"
+ },
+ "蜜雪冰城": {
+  "file": "b16.webp",
+  "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f8/95/df/f895dfa0-1bb4-10e6-ead1-40b5dae130c3/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/100x100bb.jpg"
+ },
+ "霸王茶姬": {
+  "file": "b17.webp",
+  "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fe/63/70/fe637028-c678-0f81-aa34-04c3f8efd3de/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg"
+ },
+ "喜茶": {
+  "file": "b18.webp",
+  "url": "https://www.google.com/s2/favicons?domain=heytea.com&sz=128"
+ },
+ "奈雪的茶": {
+  "file": "b19.webp",
+  "url": "https://www.google.com/s2/favicons?domain=www.naixue.com&sz=128"
+ },
+ "茶百道": {
+  "file": "b20.webp",
+  "url": "https://static.foodtalks.cn/company/logo/fa8df0642c9baf494382fab795ed3eaa98b9.jpg"
+ },
+ "古茗": {
+  "file": "b21.webp",
+  "url": "https://s3-symbol-logo.tradingview.com/guming-ltd--600.png"
+ },
+ "沪上阿姨": {
+  "file": "b22.webp",
+  "url": "https://www.google.com/s2/favicons?domain=www.hsay.com&sz=128"
+ },
+ "益禾堂": {
+  "file": "b23.webp",
+  "url": "https://static.foodtalks.cn/company/images/414/406logo.png"
+ },
+ "CoCo都可": {
+  "file": "b24.webp",
+  "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d5/02/0f/d5020f1e-d3de-dcdb-d737-c3db93017d47/AppIcon.cococalgary-0-0-1x_U007emarketing-0-0-0-6-0-0-sRGB-85-220.jpeg/100x100bb.jpg"
+ },
+ "一点点": {
+  "file": "b25.webp",
+  "url": "https://www.google.com/s2/favicons?domain=alittle-tea.com&sz=128"
+ },
+ "茶颜悦色": {
+  "file": "b26.webp",
+  "url": "https://tmpic.tmkoo.com/4b2cc3ebcb8a350c967541ee3bb13223?v=2022"
+ },
+ "库迪咖啡": {
+  "file": "b27.webp",
+  "url": "https://www.google.com/s2/favicons?domain=cotti.com&sz=128"
+ },
+ "Manner咖啡": {
+  "file": "b28.webp",
+  "url": "https://p3-sdbk2-media.byteimg.com/tos-cn-i-xv4ileqgde/bc3928eb569f4190a24bd3da3002a34e~tplv-xv4ileqgde-resize-w%3A750.image"
+ },
+ "农夫山泉": {
+  "file": "b29.webp",
+  "url": "https://www.google.com/s2/favicons?domain=nongfuspring.com&sz=128"
+ },
+ "怡宝": {
+  "file": "b30.webp",
+  "url": "https://static.foodtalks.cn/company/images/572/122logo.jpg"
+ },
+ "百事可乐": {
+  "file": "b31.webp",
+  "url": "https://www.google.com/s2/favicons?domain=pepsi.com&sz=128"
+ },
+ "元气森林": {
+  "file": "b32.webp",
+  "url": "https://p6.itc.cn/images01/20201013/4742c373ba044538a0b9dc0dec93f5b8.jpeg"
+ },
+ "伊利": {
+  "file": "b33.webp",
+  "url": "https://static.foodtalks.cn/image/post/08c468bde3182dc248e4143413b913e15263.jpg"
+ },
+ "蒙牛": {
+  "file": "b34.webp",
+  "url": "https://www.google.com/s2/favicons?domain=www.mengniu.com.cn&sz=128"
+ },
+ "盒马鲜生": {
+  "file": "b35.webp",
+  "url": "https://www.freshhema.com/favicon.ico"
+ },
+ "永辉超市": {
+  "file": "b36.webp",
+  "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2b/6a/d3/2b6ad34c-c567-10e5-04af-62c433396542/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/100x100bb.jpg"
+ },
+ "美宜佳": {
+  "file": "b37.webp",
+  "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f4/a2/d7/f4a2d76a-4f79-6247-f4fb-787bc4fd0180/AppIcon-0-0-1x_U007emarketing-0-5-0-sRGB-85-220.png/100x100bb.jpg"
+ },
+ "便利蜂": {
+  "file": "b38.webp",
+  "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cd/cd/b3/cdcdb391-05d2-ebee-bcf1-053cc5f1d66b/AppIcon-0-0-1x_U007emarketing-0-5-0-0-85-220.png/100x100bb.jpg"
+ },
+ "名创优品": {
+  "file": "b39.webp",
+  "url": "https://www.google.com/s2/favicons?domain=miniso.com&sz=128"
+ },
+ "李宁": {
+  "file": "b40.webp",
+  "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9e/67/0d/9e670dbe-7a26-64c1-dda1-326fbcd5d6e2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg"
+ },
+ "特步": {
+  "file": "b41.webp",
+  "url": "https://xtep.no/cdn/shop/files/XTEP_LOGO_1_34d51c9d-18ce-4983-bb94-5896021678b8.png?v=1768748000"
+ },
+ "斐乐": {
+  "file": "b42.webp",
+  "url": "https://logospng.org/download/fila/logo-fila-1536.png"
+ },
+ "亚瑟士": {
+  "file": "b43.webp",
+  "url": "https://www.google.com/s2/favicons?domain=asics.com&sz=128"
+ },
+ "斯凯奇": {
+  "file": "b44.webp",
+  "url": "https://www.google.com/s2/favicons?domain=skechers.com&sz=128"
+ },
+ "佳能": {
+  "file": "b45.webp",
+  "url": "https://www.google.com/s2/favicons?domain=canon.com&sz=128"
+ },
+ "乐刻运动": {
+  "file": "b46.webp",
+  "url": "https://www.google.com/s2/favicons?domain=leoao.com&sz=128"
+ },
+ "超级猩猩": {
+  "file": "b47.webp",
+  "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/09/ef/93/09ef93c6-f62b-13ac-4bcf-29977d24774b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg"
+ },
+ "沙县小吃": {
+  "file": "b48.webp",
+  "url": "https://p4.itc.cn/images01/20200707/c682154dc9ea480fb71c1f466a8d9119.jpeg"
+ },
+ "瑞幸咖啡": {
+  "file": "b49.webp",
+  "url": "https://img.meituan.net/content/19b01782ff213e777e28b847fc4647eb28602.png%40750w_1e_1l%7Cwatermark%3D0.webp"
+ },
+ "麦当劳": {
+  "file": "b50.webp",
+  "url": "https://www.mcdonalds.com/content/dam/sites/ua/nfl/newsroom/assets/logos/asset_logo_4.png"
+ },
+ "John Jeff": {
+  "file": "care00.webp",
+  "url": "https://cdnru.4stand.com/large/3e/b3/3eb333a06eeb5aa075b56db3825728fa6e703810.webp",
+  "kind": "包装或商品图裁取"
+ },
+ "适乐肤": {
+  "file": "care01.webp",
+  "url": "https://where-to-buy.co/widgets/core/config/12038348/12038348-logo.png",
+  "kind": "公开品牌资料"
+ },
+ "理肤泉": {
+  "file": "care02.webp",
+  "url": "https://cdn.brandfetch.io/idxQS2CZCn/w/640/h/640/theme/dark/icon.png?c=1bxid64Mup7aczewSAYMX&t=1748409757715",
+  "kind": "公开品牌资料"
+ },
+ "The Ordinary": {
+  "file": "care03.webp",
+  "url": "https://theordinary.com/on/demandware.static/Sites-deciem-global-Site/-/default/dwf32942b6/images/brands-logo/theOrdinary-logo.svg",
+  "kind": "品牌网站"
+ },
+ "露得清": {
+  "file": "care04.webp",
+  "url": "https://www.brandslex.de/img/logos/png/n/logo-neutrogena-01.png",
+  "kind": "公开品牌资料"
+ },
+ "一叶子": {
+  "file": "care05.webp",
+  "url": "https://logo800.cn/uploads/logoxinshang/36/logo800_16491597967443521.png",
+  "kind": "公开品牌资料"
+ },
+ "珂润": {
+  "file": "care06.webp",
+  "url": "https://www.curel.com/content/dam/sites/kaousa/www-curel-com/master/logos/curel-header-logo.svg",
+  "kind": "品牌网站"
+ },
+ "薇诺娜": {
+  "file": "care07.webp",
+  "url": "https://cdn-opimage.qiumeiapp.com/gw/home/logo.png",
+  "kind": "品牌网站"
+ },
+ "玉泽": {
+  "file": "care08.webp",
+  "url": "https://static.jahwa.com.cn/uploads/images/20250304/2025030415234113527.png",
+  "kind": "公开品牌资料"
+ },
+ "优色林": {
+  "file": "care09.webp",
+  "url": "https://www.beiersdorf.com.br/~/media/Beiersdorf/footer/brand-logos-colored/eucerin-logo-2017-v2.png?hash=8CEA39011B2341AB3CD8737A3D312E73&mw=800",
+  "kind": "公开品牌资料"
+ },
+ "雅漾": {
+  "file": "care10.webp",
+  "url": "https://cdn.brandfetch.io/idlUF2DnxM/w/968/h/968/theme/dark/icon.jpeg?c=1bxid64Mup7aczewSAYMX&t=1769608903787",
+  "kind": "公开品牌资料"
+ },
+ "安热沙": {
+  "file": "care11.webp",
+  "url": "https://pbs.twimg.com/profile_images/1497127870782578688/GXiFBlNS_400x400.jpg",
+  "kind": "公开品牌资料"
+ },
+ "欧莱雅": {
+  "file": "care12.webp",
+  "url": "https://www.loreal.com/-/media/project/loreal/brand-sites/corp/master/lcorp/articles-media/article-images/loreal-one-of-the-most-ethical-companies.jpg?h=549&hash=5E2ADE6A7913D571108F9EFEBCA9B4DA&la=en&rev=4ea81532102c4633b39700d05f00d44b&w=549",
+  "kind": "公开品牌资料"
+ },
+ "妮维雅": {
+  "file": "care13.webp",
+  "url": "https://img.nivea.com/-/media/niveax/icons/logos/favicon.png",
+  "kind": "品牌网站"
+ },
+ "凡士林": {
+  "file": "care14.webp",
+  "url": "https://assets.unileversolutions.com/v1/1228921.png",
+  "kind": "公开品牌资料"
+ },
+ "碧柔": {
+  "file": "care15.webp",
+  "url": "https://delivery-p179456-e1885092.adobeaemcloud.com/adobe/assets/urn:aaid:aem:cad95f47-9f4d-4be1-aa27-e7a5e0857d41/as/biore_logo_l.jpg?auto-format=false&t=1",
+  "kind": "品牌网站"
+ },
+ "好来": {
+  "file": "care16.webp",
+  "url": "https://www.darlie.com.cn/images/darlie-logo-CN.png",
+  "kind": "品牌网站"
+ },
+ "高露洁": {
+  "file": "care17.webp",
+  "url": "https://cdn.sanity.io/images/kx411o0q/production/42cd2526b4a4bc363dd97e0f5a4f8bffda56ffdf-1000x1000.png?auto=format",
+  "kind": "公开品牌资料"
+ },
+ "佳洁士": {
+  "file": "care18.webp",
+  "url": "https://images.ctfassets.net/g07tkjzskv8l/3BExA5JQlJWH53sUKLqYOA/92ba0609d16bec7ddb7d30f09895c6fd/crest_logo_desktop-nav_1678083033__06038.original.png?fm=webp&q=90",
+  "kind": "品牌网站"
+ },
+ "舒适达": {
+  "file": "care19.webp",
+  "url": "https://i-cf65.ch-static.com/content/dam/cf-consumer-healthcare/health-professionals/en_GB/sensitivity/GEP160_Sensodyne_logo.jpg?auto=format",
+  "kind": "公开品牌资料"
+ },
+ "云南白药牙膏": {
+  "file": "care20.webp",
+  "url": "https://p3-sdbk2-media.byteimg.com/tos-cn-i-xv4ileqgde/3bd0ec6a2434445b8b4412b4171fc7a0~tplv-xv4ileqgde-resize-w%3A750.image",
+  "kind": "公开品牌资料"
+ },
+ "欧乐B": {
+  "file": "care21.webp",
+  "url": "https://cdn11.bigcommerce.com/s-2idmiil7bp/images/stencil/original/content/eureka/homepage/oralb-logo-d.png",
+  "kind": "品牌网站"
+ },
+ "狮王": {
+  "file": "care22.webp",
+  "url": "https://www.babypowershop.com/media/codazon_cache/brand/400x400/logo/lion.jpg",
+  "kind": "公开品牌资料"
+ },
+ "李施德林": {
+  "file": "care23.webp",
+  "url": "https://cdn.freebiesupply.com/logos/large/2x/listerine-logo-black-and-white.png",
+  "kind": "公开品牌资料"
+ },
+ "舒客": {
+  "file": "care24.webp",
+  "url": "https://img.alicdn.com/imgextra/i3/355739614/O1CN01GFco1Q2KtGWMUUB7D_%21%21355739614.png",
+  "kind": "包装或商品图裁取"
+ },
+ "吉列": {
+  "file": "care25.webp",
+  "url": "https://cdn11.bigcommerce.com/s-dukhrgn8mp/images/stencil/original/content/img/header/m.Logo_Gillette_Blue.png",
+  "kind": "品牌网站"
+ },
+ "飞利浦": {
+  "file": "care26.webp",
+  "url": "https://cdn.phenompeople.com/CareerConnectResources/PHILUS/images/Wordmarklogo-Careerwebsie-1744690608191.jpg",
+  "kind": "公开品牌资料"
+ },
+ "博朗": {
+  "file": "care27.webp",
+  "url": "https://cdn.freebiesupply.com/logos/large/2x/braun-1-logo-png-transparent.png",
+  "kind": "公开品牌资料"
+ },
+ "飞科": {
+  "file": "care28.webp",
+  "url": "https://www.marketingforce.com/cn/images/logo/img63.png",
+  "kind": "公开品牌资料"
+ },
+ "舒适剃须": {
+  "file": "care29.webp",
+  "url": "https://mma.prnewswire.com/media/2968418/Schick_Logo.jpg?p=facebook",
+  "kind": "公开品牌资料"
+ },
+ "海飞丝": {
+  "file": "care30.webp",
+  "url": "https://headandshoulders.com/cdn/shop/files/h_s_logo.svg?v=1785762403&width=320",
+  "kind": "品牌网站"
+ },
+ "潘婷": {
+  "file": "care31.webp",
+  "url": "https://pantene.com/cdn/shop/files/pantene_logo_1_1080x1080.png?v=1789408478",
+  "kind": "公开品牌资料"
+ },
+ "清扬": {
+  "file": "care32.webp",
+  "url": "https://www.3wen.com/userfiles/images/342z1.jpg",
+  "kind": "公开品牌资料"
+ },
+ "多芬": {
+  "file": "care33.webp",
+  "url": "https://assets.unileversolutions.com/v1/949890.png",
+  "kind": "公开品牌资料"
+ },
+ "沙宣": {
+  "file": "care34.webp",
+  "url": "https://www.henkel.cn/resource/image/2116392/1x1/1000/1000/f8d42dabb3d63efa35c70529f4f990be/872A4D3E2B3AF51BC4AE71492C06CF69/vidal-sassoon-logo-transparent.webp",
+  "kind": "公开品牌资料"
+ },
+ "力士": {
+  "file": "care35.webp",
+  "url": "https://www.3wen.com/userfiles/images/341z1.jpg",
+  "kind": "包装或商品图裁取"
+ },
+ "舒肤佳": {
+  "file": "care36.webp",
+  "url": "https://qny.smzdm.com/202104/16/6078f2bc487a21957.jpg_a640.jpg",
+  "kind": "包装或商品图裁取"
+ },
+ "滴露": {
+  "file": "care37.webp",
+  "url": "https://phx-dettol-za-prd.gcp-husky-2.rbcloud.io/media/olsp1n0l/dettol_new_logo.png",
+  "kind": "公开品牌资料"
+ },
+ "蓝月亮": {
+  "file": "care38.webp",
+  "url": "https://www.bluemoon.com.cn/_nuxt/img/img_bluemoon_white.7a5620d.png",
+  "kind": "品牌网站"
+ },
+ "立白": {
+  "file": "care39.webp",
+  "url": "https://yxdigital.com/images/pro_list_img/logo12.webp",
+  "kind": "公开品牌资料"
+ },
+ "汰渍": {
+  "file": "care40.webp",
+  "url": "https://tide.com/images/brand_main_logo.svg",
+  "kind": "品牌网站"
+ },
+ "奥妙": {
+  "file": "care41.webp",
+  "url": "https://www.omo.com/images/h0nadbhvm6m4/68zXpMN3Shc1IgECsZjlFg/9505212f848a00b77ba23ca9cadea243/T01PX0xPR09fTE9DS1VQX0hPUklaX0JMVUUyOTRfUkdCX18xXy5wbmc/160w-92h/omo-logo.jpg",
+  "kind": "品牌网站"
+ },
+ "威露士": {
+  "file": "care42.webp",
+  "url": "https://cfcdn.she.com/critiques-nova/2024/04/148/7e14K8IpICpARGL31561028819.jpg",
+  "kind": "公开品牌资料"
+ },
+ "维达": {
+  "file": "care43.webp",
+  "url": "https://img.phb123.com/uploads/221009/806-221009135203257.png",
+  "kind": "公开品牌资料"
+ },
+ "清风": {
+  "file": "care44.webp",
+  "url": "https://www.logo9.net/userfiles/images/330z3.jpg",
+  "kind": "公开品牌资料"
+ },
+ "心相印": {
+  "file": "care45.webp",
+  "url": "https://k.sinaimg.cn/n/spider20220525/0/w800h800/20220525/94e2-7d343bb46d492fe8497b10d0a7a278c6.png/w700d1q75cms.jpg?by=cms_fixed_width",
+  "kind": "公开品牌资料"
+ },
+ "洁柔": {
+  "file": "care46.webp",
+  "url": "https://sztomore.com/news/common/assets/upload/2024/0709/015121g7.jpg",
+  "kind": "包装或商品图裁取"
+ }
+}

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="54" viewBox="0 0 40 54" preserveAspectRatio="none">
+ <defs>
+  <linearGradient id="plastic" x1="0" y1="0" x2=".32" y2="1">
+   <stop stop-color="#edfaff" stop-opacity=".48"/>
+   <stop offset=".28" stop-color="#e8f9ff" stop-opacity=".93"/>
+   <stop offset=".46" stop-color="#bdd9fc" stop-opacity=".78"/>
+   <stop offset=".8" stop-color="#91baf0" stop-opacity=".69"/>
+   <stop offset="1" stop-color="#f5fbff" stop-opacity=".75"/>
+  </linearGradient>
+  <linearGradient id="shine">
+   <stop stop-color="#fff" stop-opacity="0"/>
+   <stop offset=".38" stop-color="#fff" stop-opacity=".62"/>
+   <stop offset=".66" stop-color="#adc9ea" stop-opacity=".1"/>
+   <stop offset="1" stop-color="#fff" stop-opacity=".88"/>
+  </linearGradient>
+  <linearGradient id="fade"><stop/><stop offset=".4" stop-color="white"/></linearGradient>
+  <mask id="m"><rect width="40" height="54" fill="url(#fade)"/></mask>
+ </defs>
+ <g mask="url(#m)">
+  <path d="M0 1H15C16 8 23 6 29 8C43 12 43 42 29 46C23 48 16 46 15 53H0" fill="url(#plastic)" stroke="#fff" stroke-width="1.4"/>
+  <path d="M0 2H15C16 9 22 7 29 9C42 13 42 41 29 45C22 47 16 45 15 52H0" fill="url(#shine)" stroke="#4775a7" stroke-opacity=".25"/>
+  <path d="M23 20v14m4-16v18m4-16v14" stroke="#426697" stroke-width="1.5" opacity=".52" stroke-linecap="round"/>
+  <path d="M24 20v14m4-16v18m4-16v14" stroke="#fff" opacity=".9" stroke-linecap="round"/>
+ </g>
+</svg>

@@ -1,0 +1,60 @@
+body.thermal{--paper:#fffcf4;--print:#202e2b;--faded:#52635e;--seal:#b34327;--spruce:#006554;--fiber:#63421d09;--desk:#d2e4db}
+body.thermal.night{--paper:#222e30;--print:#edf3f5;--faded:#b7c7c5;--spruce:#77d9bd;--seal:#ffad9c;--fiber:#fff1d308;--desk:#112427}
+body.thermal main[data-page="2"]{background:radial-gradient(ellipse 110% 410px at 18% 0,var(--desk),transparent),repeating-linear-gradient(90deg,#466a5a07 0 1px,transparent 1px 24px),repeating-linear-gradient(#466a5a07 0 1px,transparent 1px 24px),var(--paper)!important;padding-inline:16px}
+body.thermal .inkPager{display:flex;align-items:center;justify-content:space-between;margin:12px 3px 18px}
+body.thermal .inkPager .chip{font-size:14px;min-height:44px}
+.printHolder{position:relative;isolation:isolate;filter:drop-shadow(0 10px 10px #062f2824) drop-shadow(0 2px 2px #23363018);margin:0 auto 32px;max-width:510px}
+.printSlot{height:15px;border-radius:12px;background:linear-gradient(#5e756b,#263832 30%,#101916 55%,#50675d);box-shadow:0 2px 1px #ffffffbd,inset 0 3px 5px #001e1b75}
+.paperFeed{overflow:hidden;margin-top:-8px}
+.paperFeed .paperRoll{margin-top:0}
+.paperRoll{position:relative;padding:24px clamp(14px,5vw,24px) 32px;margin:-8px 8px 0;color:var(--print);font:16px/1.5 ui-monospace,'SFMono-Regular','Courier New',monospace;font-variant-numeric:tabular-nums;background:linear-gradient(#38251538,transparent 11px),repeating-linear-gradient(0deg,var(--fiber) 0 1px,transparent 1px 4px),var(--paper);--teeth:linear-gradient(135deg,black 6px,transparent 0) 0 100%/12px 7px repeat-x,linear-gradient(225deg,black 6px,transparent 0) 0 100%/12px 7px repeat-x,linear-gradient(black,black) top/100% calc(100% - 6px) no-repeat;-webkit-mask:var(--teeth);mask:var(--teeth)}
+.invoiceTop{display:flex;align-items:center;justify-content:center;gap:8px;color:var(--spruce);position:relative;margin-bottom:16px}
+.invoiceTop svg{width:33px;height:29px;stroke-width:2.8}
+.invoiceTop strong{display:block;font:bold 23px/1.2 system-ui;letter-spacing:.19em}
+.invoiceTop span{display:block;font-size:12px;letter-spacing:.12em}
+.invoiceTop em{position:absolute;right:4px;top:3px;transform:rotate(12deg);padding:4px 6px;border:2px solid currentColor;outline:1px solid currentColor;outline-offset:2px;color:var(--seal);font:bold 14px system-ui;border-radius:4px}
+.invoiceTitle,.serial,.printedTotal,.inkBarcode,.inkHelp{text-align:center}
+.invoiceTitle{font:bold 16px/1.5 system-ui;letter-spacing:.08em}
+.serial{font-size:13px;color:var(--faded);margin:3px 0}
+.printedTotal{font-weight:bold;line-height:1.13;letter-spacing:-.055em;margin:7px 0 15px;white-space:nowrap;font-size:min(11.6vw,52px,calc(100vw / var(--digits)),calc(510px / var(--digits)))}
+@supports (container-type:inline-size) and (font-size:1cqi){
+ .paperRoll{container-type:inline-size}
+ .printedTotal{font-size:min(11.6vw,52px,calc(151cqi / var(--digits)))}
+}
+.printedTotal span,.printedTotal small{font-size:.62em;letter-spacing:-.03em;margin-right:3px}
+.inkLine{display:flex;align-items:baseline;flex-wrap:wrap;gap:0 8px;line-height:1.45;padding-block:4px;font-size:15px}
+.inkLine span{max-width:100%;overflow-wrap:anywhere}
+.inkLine i{flex:1;border-bottom:1px dotted currentColor;opacity:.46}
+.inkLine strong{white-space:nowrap;font-size:16px;margin-inline-start:auto}
+.inkBalance .inkLine:first-child strong{color:var(--spruce)}
+.rip{margin:19px 0;border-top:1.5px dashed var(--faded);opacity:.7;position:relative}
+body.thermal .paperRoll .inkItem{width:100%;display:grid;grid-template-columns:1fr 18% 22% 36%;align-items:center;min-height:44px;font:inherit;font-size:15px;color:inherit;background:none;padding:0;text-align:right;box-shadow:none;border:0}
+body.thermal .paperRoll .inkItem span:first-child{text-align:left;font-weight:600}
+body.thermal .paperRoll .inkItem strong{letter-spacing:-.045em;white-space:nowrap}
+body.thermal .paperRoll .inkItem span:nth-child(2),body.thermal .paperRoll .inkItem span:nth-child(3){color:var(--faded);font-size:14px}
+body.thermal .paperRoll .inkStack{display:flex;flex-wrap:wrap;gap:0 8px;justify-content:space-between}
+body.thermal .paperRoll button.inkStack{padding:6px 0;min-height:52px}
+.inkStack small{display:block;font-size:13px;font-weight:400;color:var(--faded)}
+.inkStack strong{margin-inline-start:auto}
+body.thermal .paperRoll button.inkItem:active{background:#74978220}
+body.thermal .paperRoll .inkLabels{font-size:14px;color:var(--faded);min-height:21px;margin-bottom:5px}
+.inkSum{border-top:3px double currentColor;padding-top:6px;margin-top:6px}
+.inkSum .inkLine strong{font-size:20px}
+.inkHelp{font-size:13px;color:var(--faded);margin:9px 0}
+.inkBarcode{font-size:13px;letter-spacing:.22em;padding-top:4px}
+.inkBarcode svg{display:block;width:70%;height:36px;margin:0 auto 7px;stroke:none;shape-rendering:crispEdges}
+body.thermal .inkLink{color:var(--spruce);font-weight:600;display:block;margin:8px auto 0;min-height:44px;background:none}
+body.thermal .paperRoll .monthlyDelta summary{min-height:44px}
+.paperRoll .inkChanges .changeLine:first-of-type{display:none}
+.paperRoll .inkChanges .changeLine{grid-template-columns:auto 1fr;font-size:14px}
+.paperRoll .inkChanges .changeLine b:last-child{grid-area:1/2}
+.paperRoll .inkChanges .changeLine span{grid-column:1/-1;display:flex;justify-content:space-between;align-items:baseline}
+.paperRoll .inkChanges .changeLine small{font-size:13px;color:var(--faded)}
+body.thermal .paperRoll :is(.monthlyDelta,.claimReport){padding:10px 0;margin:10px 0;background:none;border:0;box-shadow:none;color:var(--print)}
+.inkAfter{margin:26px 6px}
+.inkAfter .valuePicker{width:auto;min-width:92px;min-height:44px;margin:0;padding:7px 12px;font-size:14px;border-radius:18px;background:#7286791c}
+body.thermal .inkAnnual[open]{padding-inline:14px}
+.inkAnnual .paperRoll{margin:15px 0 0;padding-top:22px}
+.inkAnnual .inkGroup{font-size:17px;margin:18px 0 8px;color:var(--spruce)}
+.inkAnnual .printHolder{margin-bottom:14px}
+@media(max-width:370px){body.thermal main[data-page="2"]{padding-inline:10px}.paperRoll{padding-inline:14px}body.thermal .paperRoll .inkItem{font-size:14px}.inkLine strong{font-size:15px}}

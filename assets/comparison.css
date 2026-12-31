@@ -1,0 +1,30 @@
+/* Preview B. Keep the frontmost picker material. Preserve the shade on the parent. */
+body:has(>dialog.choicePane[open]) > dialog[open]:not(.choicePane):not(.composer)::backdrop {
+ -webkit-backdrop-filter:none!important;backdrop-filter:none!important
+}
+main[data-page="5"] > h3:has(.moreLink) {
+ margin:16px 0 6px;padding:0;
+}
+main[data-page="5"] > h3 > .row {align-items:center;min-height:48px}
+main[data-page="5"] .moreLink {
+ display:inline-flex;align-items:center;justify-content:center;
+ min-height:48px;padding:0 10px 0 14px;font-weight:600;
+}
+main[data-page="5"] .moreLink::after {content:none}
+main[data-page="5"] > header,main[data-page="2"] > header {
+ margin-inline:0;padding-inline:0
+}
+main.prefs[data-page="6"] {padding-inline:18px}
+main.prefs[data-page="6"] > header {margin-inline:0;padding-inline:0}
+main.prefs[data-page="6"] > .prefGroup {margin-block:20px}
+main.prefs[data-page="6"] .prefText small {margin-top:4px;line-height:1.4}
+main.prefs[data-page="6"] > .planNote {margin:12px 0 20px}
+dialog.annual[open] > form > h3 {margin:24px 0 8px;font-size:17px}
+dialog.annual[open] > form > .planNote {margin:10px 0 16px}
+dialog.annual[open] > form > .box {padding:8px 14px;margin:0}
+dialog.annual[open] > form > .box > .row {min-height:40px;margin:0;gap:8px;align-items:center}
+dialog.annual[open] > form > .box > .row b {white-space:nowrap;font-variant-numeric:tabular-nums}
+dialog.annual[open] > form > .box > .row span {overflow-wrap:anywhere}
+dialog.annual[open] > form > .box:first-of-type > .row:first-child {min-height:52px;font-weight:600}
+dialog.annual[open] > form > .box:first-of-type > .row:first-child b {font-size:clamp(18px,5vw,22px)}
+dialog.annual[open] > form > .action {margin-top:12px}
