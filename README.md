@@ -2,7 +2,13 @@
 
 一款把账本留在本机的个人记账应用。支持 Android 和浏览器，日常记账无需注册。
 
-**[下载安卓版 8.16.0](https://github.com/1851487763yl-hash/Jianji/raw/refs/heads/main/Jianji-8.16.0.apk)**　·　[完整源码 ZIP](https://github.com/1851487763yl-hash/Jianji/raw/refs/heads/main/Jianji-8.16.0-Source.zip)　·　[SHA-256 校验值](SHA256SUMS.txt)
+**[下载安卓版 8.16.0](https://github.com/1851487763yl-hash/Jianji/releases/download/v8.16.0/Jianji-8.16.0.apk)**　·　[版本与校验文件](https://github.com/1851487763yl-hash/Jianji/releases/tag/v8.16.0)　·　[更新日志](CHANGELOG.md)
+
+## 界面预览
+
+以下截图使用示例账本，依次为概览、记账和月度报告。
+
+<p><img src="docs/home.png" width="31%" alt="概览"> <img src="docs/entry.png" width="31%" alt="记账"> <img src="docs/report.png" width="31%" alt="月度报告"> </p>
 
 ## 可以做什么
 
@@ -15,7 +21,7 @@
 
 **Android 8.0 及以上**　下载 APK 后安装。升级或换机前先导出备份。8.16.0 沿用 8.14.9 的应用标识和签名，与 8.14.6 的账本彼此独立。恢复 JSON 会替换当前账本。
 
-**网页版**　解压完整源码，在解压目录运行以下命令。
+**网页版**　下载并解压 [完整源码](https://github.com/1851487763yl-hash/Jianji/archive/refs/tags/v8.16.0.zip)，在解压目录运行以下命令。
 
 ```sh
 python -m http.server 8000 --bind 127.0.0.1 --directory assets
@@ -31,6 +37,6 @@ Android 版不申请互联网权限。通知记账可选，开启后系统会授
 
 ## 源码和素材
 
-源码压缩包包含网页界面、Android 原生代码、资源、构建脚本和测试。构建说明见包内 BUILD.md。发行签名私钥不随源码分发，自行构建需使用自己的签名配置并相应调整 run.sh 的发行证书检查。
+[网页界面](assets/) · [Android 原生代码](java/) · [测试](tests/) · [构建说明](BUILD.md)。发行签名私钥不随源码分发，自行构建需使用自己的签名配置并相应调整 run.sh 的发行证书检查。
 
 第三方图标与 OCR 组件保留各自许可和署名，详见应用内「关于」及源码包中的 assets/icons 和 assets/ocr。品牌标识归各自权利人所有。
